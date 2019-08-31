@@ -12,3 +12,9 @@
 - DBの設計を確認する
     - うんこクエリを発行してないか？
 - ロードバランサー
+
+## まず最初にやる
+
+1. goアプリケーションコード用の非公開リモートリポジトリを作る
+1. `cd {goのアプリケーションコードの場所} && echo {実行バイナリ} > .gitignore && git remote add うんたん && git add -A && git commit -m hi && git push -u origin master`
+1. あいやとさっくんちょが  `git clone`
